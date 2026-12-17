@@ -587,7 +587,7 @@
       "dotnetstarterprojecttemplate.application": {
         "type": "Project",
         "dependencies": {
-          "Aspire.Microsoft.EntityFrameworkCore.SqlServer": "[17.0.1, )",
+          "Aspire.Microsoft.EntityFrameworkCore.SqlServer": "[17.0.2, )",
           "CSharpFunctionalExtensions": "[3.7.0, )",
           "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.1, )"
         }
@@ -606,9 +606,9 @@
       },
       "Aspire.Microsoft.EntityFrameworkCore.SqlServer": {
         "type": "CentralTransitive",
-        "requested": "[17.0.1, )",
-        "resolved": "17.0.1",
-        "contentHash": "/MGf/5AKJOu/UEmOdpjiKCKphbqO9OehXwS/fpem2ScZIMZyRT0KyoTAMxxNUpRsltWHfUWnK9YwO8SNi9n80Q==",
+        "requested": "[17.0.2, )",
+        "resolved": "17.0.2",
+        "contentHash": "QdEIC0ZuMptFepxCEyo2M/w15kX/JsJTCXeOrfGWACHj+2fjCTqnnrpGSPBSdYc5nWOAZqVFEpi6zFi6MamwgA==",
         "dependencies": {
           "Azure.Core": "1.63.0",
           "Azure.Identity": "1.21.0",
