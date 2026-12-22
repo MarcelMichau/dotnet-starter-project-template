@@ -63,15 +63,15 @@
       },
       "TUnit": {
         "type": "Direct",
-        "requested": "[1.95.4, )",
-        "resolved": "1.95.4",
-        "contentHash": "uiCf53ROPCWGhJFILh/KcG8SzMEsRiJ9fj0sHEwS2/AMi3eb2FvrkD1NsAALHMOQEcO5iqXNJ2gLBYLIIu0/QQ==",
+        "requested": "[1.95.9, )",
+        "resolved": "1.95.9",
+        "contentHash": "vwdeSyFm0v3Pk2IfrzBIsgwuKJzDEBznFVNM9jLVdrqWMAeh6OFxwMUbgByduGZYdm/0b++303QLnwlqnbJWrQ==",
         "dependencies": {
           "Microsoft.Testing.Extensions.CodeCoverage": "18.12.0",
           "Microsoft.Testing.Extensions.Telemetry": "2.5.3",
           "Microsoft.Testing.Extensions.TrxReport": "2.5.3",
-          "TUnit.Assertions": "1.95.4",
-          "TUnit.Engine": "1.95.4"
+          "TUnit.Assertions": "1.95.9",
+          "TUnit.Engine": "1.95.9"
         }
       },
       "Aspire.Hosting": {
@@ -1224,23 +1224,23 @@
       },
       "TUnit.Assertions": {
         "type": "Transitive",
-        "resolved": "1.95.4",
-        "contentHash": "Z30oLaTDNCha0/zzWhvcqLDy2slSZ9wvPfNQoS+Qhem14HaraBdCXoQgYHlTgLpk+cXJ3fQDp8QyRtFTW1XVNg=="
+        "resolved": "1.95.9",
+        "contentHash": "RJzX2RhJXMu+isbNcnl/ZECMhh6DtAPEShnHeLz5nMrdH+YlF1p/1wyvJgjcQ93gXHrwCouM6bfZcbwIJLMD3w=="
       },
       "TUnit.Core": {
         "type": "Transitive",
-        "resolved": "1.95.4",
-        "contentHash": "sfaBXC5vUtBAFArHTUqgnlaY9Y7k7sxfgLyYRZdz4fIR32PcQhwcc4MA20xOZXV8No+SX7WyqepeFC3AAQqFlA=="
+        "resolved": "1.95.9",
+        "contentHash": "YznLW+8jR5dGs2YgUIOrymHHBy6TBFa6IdTGJ9spacc8cmOhrfDuisUjxdYdc9Vrk3KPxU1s9gOhWi0lbhKAUw=="
       },
       "TUnit.Engine": {
         "type": "Transitive",
-        "resolved": "1.95.4",
-        "contentHash": "JtOYDNStp02AknDsl8+L+u9mAjfh1dS0957Xlb1150dyCExeRbX5sT4d+s+xMd8DltxaM3ysUFaqvs+k6hZqsQ==",
+        "resolved": "1.95.9",
+        "contentHash": "BuuJEbSHzO9vs8kzCYp+SvmGpV338ssO0FWL4YSHuAwSmiJnDH/VWxaG2V3EBg1qWmNLlzF5w6gklY16/yqdBg==",
         "dependencies": {
           "Microsoft.Testing.Extensions.TrxReport.Abstractions": "2.5.3",
           "Microsoft.Testing.Platform": "2.5.3",
           "Microsoft.Testing.Platform.MSBuild": "2.5.3",
-          "TUnit.Core": "1.95.4"
+          "TUnit.Core": "1.95.9"
         }
       },
       "YamlDotNet": {
